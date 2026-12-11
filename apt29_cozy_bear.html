@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APT29 (Cozy Bear) | Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <p class="site-title">Analyst Notebook</p>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <nav aria-label="Profile navigation"><a href="index.html">Back to index</a></nav>
+<article class="profile" id="apt29" data-name="APT29" data-aliases="APT 29, Cozy Bear, The Dukes, Midnight Blizzard" data-country="Russia" data-topics="espionage diplomacy government cloud supply chain SolarWinds Orion">
+  <h1>APT29</h1>
+  <p class="intro">APT29 collects intelligence on foreign governments and other organisations, sometimes reaching customers across borders through a trusted supplier. <sup><a href="#apt29-source-1">1</a></sup></p>
+  <div class="grid">
+    <section>
+      <h2>At a glance</h2>
+      <dl>
+        <dt>Names in reporting</dt><dd>The UK National Cyber Security Centre (NCSC) lists Cozy Bear, the Dukes and Midnight Blizzard as names for APT29. <sup><a href="#apt29-source-2">2</a></sup></dd>
+        <dt>Associated country</dt><dd>Russia. <sup><a href="#apt29-source-2">2</a></sup></dd>
+        <dt>Attribution</dt><dd>In February 2024 the NCSC and its partners assessed that APT29 was almost certainly part of Russia’s Foreign Intelligence Service (SVR). <sup><a href="#apt29-source-2">2</a></sup></dd>
+        <dt>Reported objectives and targets</dt><dd>Foreign intelligence collection. Reported targets include government departments, diplomatic missions and think tanks. <sup><a href="#apt29-source-2">2</a></sup></dd>
+        <dt>Sources reviewed</dt><dd><time datetime="2026-12-11">11 December 2026</time></dd>
+      </dl>
+    </section>
+    <section>
+      <h2>Modus operandi</h2>
+      <p>As organisations moved services into the cloud, investigators observed a corresponding shift in how the group sought access. The 2024 advisory describes activity involving accounts that run applications and accounts belonging to former staff. Both can remain active long after a user would expect anyone to need them. <sup><a href="#apt29-source-2">2</a></sup></p>
+      <h2>Reported techniques</h2>
+      <ul><li><strong>Use of existing cloud accounts.</strong> Activity recorded under a familiar account name can still warrant investigation. <sup><a href="#apt29-source-2">2</a></sup></li>
+      <li><strong>Software supply-chain compromise.</strong> Customers received affected software through an established supplier in the Orion campaign. <sup><a href="#apt29-source-1">1</a></sup></li></ul>
+    </section>
+  </div>
+  <section>
+    <h2>Campaign in focus · SolarWinds Orion, 2020</h2>
+    <p>The compromise of Orion, a network management product, affected customers around the world, including US government departments. On 15 April 2021 the UK publicly attributed the operation to the SVR. For an analyst briefing a customer, two questions matter: did the organisation receive affected software, and what evidence shows that anyone subsequently accessed its information? The distribution figure alone answers only the first question at a population level. <sup><a href="#apt29-source-1">1</a></sup></p>
+  </section>
+  <section class="source-notes">
+    <h2>Sources and evidence</h2>
+    <ol>
+      <li id="apt29-source-1">UK Foreign, Commonwealth &amp; Development Office · 15 April 2021 · opening assessment and SolarWinds entry. <a href="https://www.gov.uk/government/news/russia-uk-exposes-russian-involvement-in-solarwinds-cyber-compromise">UK exposes Russian involvement in SolarWinds cyber compromise</a></li>
+      <li id="apt29-source-2">UK NCSC and partners · February 2024 · summary and account activity sections. <a href="https://www.ncsc.gov.uk/news/svr-cyber-actors-adapt-tactics-for-initial-cloud-access">SVR cyber actors adapt tactics for initial cloud access</a></li>
+    </ol>
+  </section>
+  <a href="index.html">Return to profile index</a>
+</article>
+  </main>
+</body>
+</html>

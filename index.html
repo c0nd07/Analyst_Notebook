@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <h1>Analyst Notebook</h1>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <h2 id="profile-index">APT profile index</h2>
+    <form id="search-controls" role="search" hidden>
+      <div class="filter-row"><div><label for="search">Find a profile</label>
+      <div class="search-field">
+        <input type="search" id="search" placeholder="Search profiles...">
+        <button class="search-submit" type="submit" aria-label="Search profiles">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
+               fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round">
+            <circle cx="10" cy="10" r="6.5"></circle>
+            <path d="m15 15 6 6"></path>
+          </svg>
+        </button>
+      </div>
+      </div><div><label for="country">Associated country</label>
+      <select id="country"><option value="">All countries</option></select></div></div>
+      <p id="results" role="status"></p>
+      <button id="clear" type="button" hidden>Reset filters</button>
+    </form>
+    <div class="carousel">
+      <button type="button" class="strip-arrow" id="previous" aria-label="Previous fact sheet" aria-controls="articles" hidden disabled></button>
+      <ul id="articles">
+      <li data-name="Sandworm" data-aliases="APT44, APT 44, Voodoo Bear, Seashell Blizzard, ELECTRUM, Sandworm Team" data-country="Russia" data-topics="energy Ukraine electricity grid grey zone sabotage G0034">
+        <a class="profile-card" href="apt44_sandworm.html">
+          <h3>Sandworm</h3>
+          <p class="nation">Russia</p>
+          <p class="aliases">Aliases: APT44, APT 44, Voodoo Bear, Seashell Blizzard, ELECTRUM, Sandworm Team</p>
+          <p>Sandworm’s espionage and sabotage against Ukraine’s electricity sector show how a cyber operation can threaten the delivery of an essential service.</p>
+        </a>
+      </li>
+      <li data-name="APT1" data-aliases="Comment Crew, Comment Group, Comment Panda" data-country="China" data-topics="industrial espionage nuclear energy Westinghouse commercial negotiations">
+        <a class="profile-card" href="apt1_comment_crew.html">
+          <h3>APT1</h3>
+          <p class="nation">China</p>
+          <p class="aliases">Aliases: Comment Crew, Comment Group, Comment Panda</p>
+          <p>APT1 illustrates the value of commercial intelligence during industrial negotiations, when an executive’s correspondence can be as sensitive as an engineering drawing.</p>
+        </a>
+      </li>
+      <li data-name="APT28" data-aliases="Fancy Bear, Forest Blizzard, Sofacy, Sednit" data-country="Russia" data-topics="elections GRU political espionage email">
+        <a class="profile-card" href="apt28_fancy_bear.html">
+          <h3>APT28</h3>
+          <p class="nation">Russia</p>
+          <p class="aliases">Aliases: Fancy Bear, Forest Blizzard, Sofacy, Sednit</p>
+          <p>APT28 has collected political correspondence whose later publication exposed private deliberations during a US presidential election.</p>
+        </a>
+      </li>
+      <li data-name="APT29" data-aliases="APT 29, Cozy Bear, The Dukes, Midnight Blizzard" data-country="Russia" data-topics="espionage diplomacy government cloud supply chain SolarWinds Orion">
+        <a class="profile-card" href="apt29_cozy_bear.html">
+          <h3>APT29</h3>
+          <p class="nation">Russia</p>
+          <p class="aliases">Aliases: APT 29, Cozy Bear, The Dukes, Midnight Blizzard</p>
+          <p>APT29 collects intelligence on foreign governments and other organisations, sometimes reaching customers across borders through a trusted supplier.</p>
+        </a>
+      </li>
+      <li data-name="APT32 (OceanLotus)" data-aliases="OceanLotus, SeaLotus, Canvas Cyclone" data-country="Vietnam" data-topics="espionage Southeast Asia government public health COVID-19">
+        <a class="profile-card" href="apt32_oceanlotus.html">
+          <h3>APT32 (OceanLotus)</h3>
+          <p class="nation">Vietnam</p>
+          <p class="aliases">Aliases: OceanLotus, SeaLotus, Canvas Cyclone</p>
+          <p>APT32 has pursued intelligence on regional political and economic issues, including the Chinese authorities’ response to the early COVID-19 outbreak.</p>
+        </a>
+      </li>
+      <li data-name="APT33" data-aliases="Peach Sandstorm, Elfin, HOLMIUM" data-country="Iran" data-topics="aviation energy aerospace satellites intelligence collection">
+        <a class="profile-card" href="apt33_peach_sandstorm.html">
+          <h3>APT33</h3>
+          <p class="nation">Iran</p>
+          <p class="aliases">Aliases: Peach Sandstorm, Elfin, HOLMIUM</p>
+          <p>APT33 has repeatedly shown interest in aviation and energy, with later reporting extending the picture to satellite communications and government organisations.</p>
+        </a>
+      </li>
+      <li data-name="APT36 (Transparent Tribe)" data-aliases="Transparent Tribe, APT36, Mythic Leopard" data-country="Pakistan" data-topics="South Asia education India Afghanistan diplomacy defence research">
+        <a class="profile-card" href="apt36_transparent_tribe.html">
+          <h3>APT36 (Transparent Tribe)</h3>
+          <p class="nation">Pakistan</p>
+          <p class="aliases">Aliases: Transparent Tribe, APT36, Mythic Leopard</p>
+          <p>Transparent Tribe has extended its recurring interest in South Asian government and defence targets to students and educational institutions in India.</p>
+        </a>
+      </li>
+      <li data-name="APT37" data-aliases="ScarCruft, Reaper, Group123" data-country="North Korea" data-topics="espionage journalism Korean peninsula surveillance">
+        <a class="profile-card" href="apt37_scarcruft.html">
+          <h3>APT37</h3>
+          <p class="nation">North Korea</p>
+          <p class="aliases">Aliases: ScarCruft, Reaper, Group123</p>
+          <p>APT37 has conducted surveillance against people and organisations with an interest in North Korea, including readers of a South Korean publication.</p>
+        </a>
+      </li>
+      <li data-name="APT38" data-aliases="Bluenoroff, BeagleBoyz" data-country="North Korea" data-topics="banking financial theft Bangladesh SWIFT">
+        <a class="profile-card" href="apt38_bluenoroff.html">
+          <h3>APT38</h3>
+          <p class="nation">North Korea</p>
+          <p class="aliases">Aliases: Bluenoroff, BeagleBoyz</p>
+          <p>APT38 is the North Korean financial operations cluster associated with the theft of 81 million US dollars from Bangladesh Bank.</p>
+        </a>
+      </li>
+      <li data-name="APT41" data-aliases="Wicked Panda, Brass Typhoon" data-country="China" data-topics="espionage finance shipping logistics technology databases">
+        <a class="profile-card" href="apt41_wicked_panda.html">
+          <h3>APT41</h3>
+          <p class="nation">China</p>
+          <p class="aliases">Aliases: Wicked Panda, Brass Typhoon</p>
+          <p>APT41 has conducted prolonged espionage against commercial networks, alongside separately reported activity undertaken for financial gain.</p>
+        </a>
+      </li>
+      <li data-name="APT42" data-aliases="" data-country="Iran" data-topics="espionage civil society journalists academia NGOs surveillance">
+        <a class="profile-card" href="apt42_no_alias.html">
+          <h3>APT42</h3>
+          <p class="nation">Iran</p>
+          <p>APT42 targets people with access to policy discussions and civil society networks, sometimes obtaining sensitive documents through their cloud accounts.</p>
+        </a>
+      </li>
+      <li data-name="Kimsuky" data-aliases="Emerald Sleet, THALLIUM" data-country="North Korea" data-topics="Korean peninsula foreign policy nuclear sanctions think tanks APT43">
+        <a class="profile-card" href="apt00_kimsuky.html">
+          <h3>Kimsuky</h3>
+          <p class="nation">North Korea</p>
+          <p class="aliases">Aliases: Emerald Sleet, THALLIUM</p>
+          <p>Kimsuky’s collection has focused on people and institutions able to explain foreign policy, sanctions and security decisions affecting the Korean peninsula.</p>
+        </a>
+      </li>
+      <li data-name="Lazarus Group" data-aliases="Lazarus, Diamond Sleet, Labyrinth Chollima" data-country="North Korea" data-topics="Sony entertainment destructive operations espionage">
+        <a class="profile-card" href="apt00_lazarus_group.html">
+          <h3>Lazarus Group</h3>
+          <p class="nation">North Korea</p>
+          <p class="aliases">Aliases: Lazarus, Diamond Sleet, Labyrinth Chollima</p>
+          <p>Lazarus Group is a broad tracking name for North Korean state-linked activity that includes the destructive attack on Sony Pictures Entertainment.</p>
+        </a>
+      </li>
+      <li data-name="MuddyWater" data-aliases="MERCURY, Mango Sandstorm, Seedworm" data-country="Iran" data-topics="espionage cloud telecoms government disruption">
+        <a class="profile-card" href="apt00_muddywater.html">
+          <h3>MuddyWater</h3>
+          <p class="nation">Iran</p>
+          <p class="aliases">Aliases: MERCURY, Mango Sandstorm, Seedworm</p>
+          <p>MuddyWater has obtained access to organisations of intelligence interest, and investigators have linked some of that access to destructive activity by a suspected partner.</p>
+        </a>
+      </li>
+      <li data-name="OilRig (APT34)" data-aliases="OilRig, APT34, Helix Kitten, Hazel Sandstorm" data-country="Iran" data-topics="Israel energy government healthcare espionage">
+        <a class="profile-card" href="apt34_oilrig.html">
+          <h3>OilRig (APT34)</h3>
+          <p class="nation">Iran</p>
+          <p class="aliases">Aliases: OilRig, APT34, Helix Kitten, Hazel Sandstorm</p>
+          <p>OilRig reporting describes repeated collection against Middle Eastern organisations, including Israeli targets revisited with successive generations of software.</p>
+        </a>
+      </li>
+      <li data-name="Salt Typhoon" data-aliases="" data-country="China" data-topics="telecommunications espionage call records carriers metadata">
+        <a class="profile-card" href="apt00_salt_typhoon.html">
+          <h3>Salt Typhoon</h3>
+          <p class="nation">China</p>
+          <p>Salt Typhoon reporting concerns access to communications providers, where a single intrusion can expose information about many people outside the provider itself.</p>
+        </a>
+      </li>
+      <li data-name="Turla" data-aliases="Secret Blizzard, Waterbug, Venomous Bear" data-country="Russia" data-topics="diplomacy documents government NATO espionage Snake">
+        <a class="profile-card" href="apt00_turla.html">
+          <h3>Turla</h3>
+          <p class="nation">Russia</p>
+          <p class="aliases">Aliases: Secret Blizzard, Waterbug, Venomous Bear</p>
+          <p>Turla has collected sensitive documents from diplomatic and other government networks over many years, sometimes using infrastructure belonging to other victims.</p>
+        </a>
+      </li>
+      <li data-name="Volt Typhoon" data-aliases="Bronze Silhouette, Vanguard Panda" data-country="China" data-topics="Guam infrastructure utilities communications pre-positioning">
+        <a class="profile-card" href="apt00_volt_typhoon.html">
+          <h3>Volt Typhoon</h3>
+          <p class="nation">China</p>
+          <p class="aliases">Aliases: Bronze Silhouette, Vanguard Panda</p>
+          <p>Volt Typhoon’s long-lived access to US infrastructure matters because investigators assessed that it could support future disruption during a crisis.</p>
+        </a>
+      </li>
+      </ul>
+      <button type="button" class="strip-arrow" id="next" aria-label="Next fact sheet" aria-controls="articles" hidden></button>
+    </div>
+
+  </main>
+</body>
+</html>

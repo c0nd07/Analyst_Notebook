@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APT36 (Transparent Tribe) | Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <p class="site-title">Analyst Notebook</p>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <nav aria-label="Profile navigation"><a href="index.html">Back to index</a></nav>
+    <article class="profile" id="apt36" data-name="APT36 (Transparent Tribe)" data-country="Pakistan" data-aliases="Transparent Tribe, APT36, Mythic Leopard" data-topics="South Asia education India Afghanistan diplomacy defence research">
+      <h1>APT36 (Transparent Tribe)</h1>
+      <p class="intro">Transparent Tribe has extended its recurring interest in South Asian government and defence targets to students and educational institutions in India. <sup><a href="#apt36-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt36-source-2" aria-label="Source 2">[2]</a></sup></p>
+      <div class="grid">
+        <section>
+          <h2>At a glance</h2>
+          <dl>
+            <dt>Names in reporting</dt><dd>MITRE uses Transparent Tribe and lists APT36 and Mythic Leopard among the associated names. Cisco Talos uses Transparent Tribe in its investigation of activity affecting education. <sup><a href="#apt36-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt36-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Associated country</dt><dd>Pakistan <sup><a href="#apt36-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Attribution</dt><dd>MITRE describes a suspected Pakistan-based group. Talos assessed with high confidence that a Pakistani hosting provider supplied infrastructure used in the education campaign. That finding concerns a provider and does not by itself identify a government sponsor or establish who directed the operation. <sup><a href="#apt36-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt36-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Objectives and targets</dt><dd>MITRE records defence, diplomatic and research organisations in India and Afghanistan among the group’s main targets. The later investigation identified students as targets in their own right, extending the potential impact beyond institutional networks. <sup><a href="#apt36-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt36-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Sources reviewed</dt><dd><time datetime="2026-12-11">11 December 2026</time></dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Modus operandi</h2>
+          <p>Talos linked the education campaign to the group through its infrastructure and repeated use of CrimsonRAT, software that can provide continuing remote access. The change in the intended recipients was significant even though aspects of the activity were familiar from investigations involving government personnel. <sup><a href="#apt36-source-2" aria-label="Source 2">[2]</a></sup></p>
+          <h2>Reported techniques</h2>
+          <ul>
+            <li>Investigators described approaches using material relevant to the education sector. The intended recipient and the institution mentioned in a document can be different parties. <sup><a href="#apt36-source-2" aria-label="Source 2">[2]</a></sup></li>
+            <li>Talos found remote-access software deployed in the campaign. Its capabilities are relevant when assessing an affected device, but deployment alone cannot identify the particular research or personal records viewed. <sup><a href="#apt36-source-2" aria-label="Source 2">[2]</a></sup></li>
+          </ul>
+        </section>
+      </div>
+      <section>
+        <h2>Campaign in focus · Indian educational institutions · reported July 2022</h2>
+        <p>On 13 July Talos described an ongoing campaign against students at several institutions in India. Its investigation connected the operation to Transparent Tribe and documented deployment of CrimsonRAT. The researchers also identified infrastructure operated through third parties. In a briefing, the strongest reported outcome is access to affected systems. The data publicly available do not establish a complete victim count or an inventory of stolen student records. <sup><a href="#apt36-source-2" aria-label="Source 2">[2]</a></sup></p>
+      </section>
+      <section class="source-notes">
+        <h2>Sources and evidence</h2>
+        <ol>
+        <li id="apt36-source-1">MITRE ATT&amp;CK, 31 July 2026; group overview, associated names and techniques. <a href="https://attack.mitre.org/groups/G0134/">APT36 (Transparent Tribe) · G0134</a></li>
+        <li id="apt36-source-2">Cisco Talos, 13 July 2022; overview and targeting. <a href="https://blog.talosintelligence.com/transparent-tribe-targets-education/">Transparent Tribe begins targeting education sector in latest campaign</a></li>
+        </ol>
+      </section>
+      <a href="index.html">Back to index</a>
+    </article>
+  </main>
+</body>
+</html>

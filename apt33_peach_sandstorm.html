@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APT33 | Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <p class="site-title">Analyst Notebook</p>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <nav aria-label="Profile navigation"><a href="index.html">Back to index</a></nav>
+    <article class="profile" id="apt33" data-name="APT33" data-country="Iran" data-aliases="Peach Sandstorm, Elfin, HOLMIUM" data-topics="aviation energy aerospace satellites intelligence collection">
+      <h1>APT33</h1>
+      <p class="intro">APT33 has repeatedly shown interest in aviation and energy, with later reporting extending the picture to satellite communications and government organisations. <sup><a href="#apt33-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt33-source-2" aria-label="Source 2">[2]</a></sup></p>
+      <div class="grid">
+        <section>
+          <h2>At a glance</h2>
+          <dl>
+            <dt>Names in reporting</dt><dd>MITRE associates Elfin, HOLMIUM and Peach Sandstorm with APT33. Microsoft uses Peach Sandstorm in its account of operations in the United States and the United Arab Emirates. <sup><a href="#apt33-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt33-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Associated country</dt><dd>Iran <sup><a href="#apt33-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Attribution</dt><dd>MITRE describes a suspected Iranian group active since at least 2013. Microsoft attributes the Tickler activity to an Iranian state-sponsored actor. These assessments identify a country connection without establishing the chain of command for every operation. <sup><a href="#apt33-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt33-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Objectives and targets</dt><dd>Earlier reporting covers aviation and energy targets in South Korea, Saudi Arabia and the United States. The later Microsoft investigation includes satellite companies, communications equipment, the oil and gas industry and government bodies. <sup><a href="#apt33-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt33-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Sources reviewed</dt><dd><time datetime="2026-12-11">11 December 2026</time></dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Modus operandi</h2>
+          <p>Microsoft found that the group treated accounts at different organisations differently. Some educational institutions were targeted to obtain resources, while satellite and defence organisations were direct intelligence targets. A list of affected sectors can obscure that difference in purpose. <sup><a href="#apt33-source-2" aria-label="Source 2">[2]</a></sup></p>
+          <h2>Reported techniques</h2>
+          <ul>
+            <li>Investigators recorded widespread attempts to obtain access to accounts alongside more selective deployment of software on particular systems. <sup><a href="#apt33-source-2" aria-label="Source 2">[2]</a></sup></li>
+            <li>Microsoft also observed information gathering through professional networks. Contact with a member of staff is one observation an analyst can record separately from evidence of access to an employer’s systems. <sup><a href="#apt33-source-2" aria-label="Source 2">[2]</a></sup></li>
+          </ul>
+        </section>
+      </div>
+      <section>
+        <h2>Campaign in focus · Tickler campaign · April to July 2024</h2>
+        <p>Microsoft observed deployment of a previously undocumented backdoor that it named Tickler. The investigation reported its use against targets in the US and UAE and linked it to Peach Sandstorm’s intelligence collection. Deployment establishes a means of continued access at affected targets. The report’s sector list alone cannot show which satellite programme or government files, if any, were collected at a particular organisation. <sup><a href="#apt33-source-2" aria-label="Source 2">[2]</a></sup></p>
+      </section>
+      <section class="source-notes">
+        <h2>Sources and evidence</h2>
+        <ol>
+        <li id="apt33-source-1">MITRE ATT&amp;CK, 31 July 2026; group overview, associated names and techniques. <a href="https://attack.mitre.org/groups/G0064/">APT33 · G0064</a></li>
+        <li id="apt33-source-2">Microsoft Threat Intelligence, 28 August 2024; opening findings and Tickler section. <a href="https://www.microsoft.com/en-us/security/blog/2024/08/28/peach-sandstorm-deploys-new-custom-tickler-malware-in-long-running-intelligence-gathering-operations/">Peach Sandstorm deploys new custom Tickler malware in long-running intelligence gathering operations</a></li>
+        </ol>
+      </section>
+      <a href="index.html">Back to index</a>
+    </article>
+  </main>
+</body>
+</html>

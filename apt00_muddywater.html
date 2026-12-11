@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MuddyWater | Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <p class="site-title">Analyst Notebook</p>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <nav aria-label="Profile navigation"><a href="index.html">Back to index</a></nav>
+    <article class="profile" id="muddywater" data-name="MuddyWater" data-country="Iran" data-aliases="MERCURY, Mango Sandstorm, Seedworm" data-topics="espionage cloud telecoms government disruption">
+      <h1>MuddyWater</h1>
+      <p class="intro">MuddyWater has obtained access to organisations of intelligence interest, and investigators have linked some of that access to destructive activity by a suspected partner. <sup><a href="#muddywater-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#muddywater-source-2" aria-label="Source 2">[2]</a></sup></p>
+      <div class="grid">
+        <section>
+          <h2>At a glance</h2>
+          <dl>
+            <dt>Names in reporting</dt><dd>Microsoft renamed MERCURY as Mango Sandstorm. MITRE associates both names and Seedworm with MuddyWater. Microsoft tracks the other actor in the destructive case separately as Storm-1084, previously DEV-1084. <sup><a href="#muddywater-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#muddywater-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Associated country</dt><dd>Iran <sup><a href="#muddywater-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Attribution</dt><dd>MITRE records an assessment that MuddyWater is a subordinate element of Iran’s Ministry of Intelligence and Security. Microsoft assessed that the two actors in the case probably worked together. These assessments address different relationships and carry different implications. <sup><a href="#muddywater-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#muddywater-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Objectives and targets</dt><dd>Reported targets span telecommunications, government, defence and oil and gas. The group has operated in the Middle East and further afield, including Europe, Africa and North America. <sup><a href="#muddywater-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Sources reviewed</dt><dd><time datetime="2026-12-11">11 December 2026</time></dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Modus operandi</h2>
+          <p>Microsoft compared access activity with later actions on the same estate. Its analysis distinguished gaining a foothold from using that access to cause damage. In a joint operation, continuity at the victim does not necessarily establish continuity of personnel at the keyboard. <sup><a href="#muddywater-source-2" aria-label="Source 2">[2]</a></sup></p>
+          <h2>Reported techniques</h2>
+          <ul>
+            <li>Investigators recorded access to an organisation’s own systems that later extended to services hosted in the cloud. <sup><a href="#muddywater-source-2" aria-label="Source 2">[2]</a></sup></li>
+            <li>The follow-on actor deleted resources and disrupted services. Microsoft assessed the effects as destructive even though aspects of the activity resembled criminal extortion. <sup><a href="#muddywater-source-2" aria-label="Source 2">[2]</a></sup></li>
+          </ul>
+        </section>
+      </div>
+      <section>
+        <h2>Campaign in focus · Destruction across a hybrid environment · reported April 2023</h2>
+        <p>Microsoft documented an affected organisation whose local and cloud environments both suffered damage. Its investigation attributed the enabling activity to MERCURY and assessed that DEV-1084 likely conducted the destructive phase in partnership with it. The company documented irreversible actions affecting cloud resources. For a briefing, that observed loss is firmer ground than a claim about a ransom motive or an assertion that MuddyWater personally carried out each deletion. <sup><a href="#muddywater-source-2" aria-label="Source 2">[2]</a></sup></p>
+      </section>
+      <section class="source-notes">
+        <h2>Sources and evidence</h2>
+        <ol>
+        <li id="muddywater-source-1">MITRE ATT&amp;CK, 31 July 2026; group overview, associated names and techniques. <a href="https://attack.mitre.org/groups/G0069/">MuddyWater · G0069</a></li>
+        <li id="muddywater-source-2">Microsoft Threat Intelligence, 7 April 2023; attribution and impact sections. <a href="https://www.microsoft.com/en-us/security/blog/2023/04/07/mercury-and-dev-1084-destructive-attack-on-hybrid-environment/">MERCURY and DEV-1084: Destructive attack on hybrid environment</a></li>
+        </ol>
+      </section>
+      <a href="index.html">Back to index</a>
+    </article>
+  </main>
+</body>
+</html>

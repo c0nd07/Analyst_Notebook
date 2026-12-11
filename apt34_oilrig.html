@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OilRig (APT34) | Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <p class="site-title">Analyst Notebook</p>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <nav aria-label="Profile navigation"><a href="index.html">Back to index</a></nav>
+    <article class="profile" id="oilrig" data-name="OilRig (APT34)" data-country="Iran" data-aliases="OilRig, APT34, Helix Kitten, Hazel Sandstorm" data-topics="Israel energy government healthcare espionage">
+      <h1>OilRig (APT34)</h1>
+      <p class="intro">OilRig reporting describes repeated collection against Middle Eastern organisations, including Israeli targets revisited with successive generations of software. <sup><a href="#oilrig-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#oilrig-source-2" aria-label="Source 2">[2]</a></sup></p>
+      <div class="grid">
+        <section>
+          <h2>At a glance</h2>
+          <dl>
+            <dt>Names in reporting</dt><dd>MITRE associates APT34, Helix Kitten and Hazel Sandstorm with OilRig. ESET now uses OilRig as a parent group and assigns the campaigns described here to its Lyceum subgroup. That narrower name identifies a part of ESET’s collection. <sup><a href="#oilrig-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#oilrig-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Associated country</dt><dd>Iran <sup><a href="#oilrig-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Attribution</dt><dd>MITRE describes a suspected Iranian group assessed to work on behalf of the Iranian government. Its account cites infrastructure and targeting patterns. The cited campaign investigation does not identify an individual directing the operation. <sup><a href="#oilrig-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#oilrig-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Objectives and targets</dt><dd>Targets include governments and organisations in finance, energy, chemicals and telecommunications. ESET’s examples concern Israel, where its updated Lyceum description also identifies healthcare and local government as sectors of interest. <sup><a href="#oilrig-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#oilrig-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Sources reviewed</dt><dd><time datetime="2026-12-11">11 December 2026</time></dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Modus operandi</h2>
+          <p>ESET compared campaigns a year apart and found related software, similar choices about what to collect and repeated interest in Israeli organisations. The researchers used these observations together to support the connection. A victim’s nationality alone would have been a much weaker basis for attribution. <sup><a href="#oilrig-source-2" aria-label="Source 2">[2]</a></sup></p>
+          <h2>Reported techniques</h2>
+          <ul>
+            <li>Investigators found collection of information stored by browsers on affected machines. This brings an individual user’s recent activity into the scope of an incident assessment. <sup><a href="#oilrig-source-2" aria-label="Source 2">[2]</a></sup></li>
+            <li>A legitimate Israeli website was itself compromised and used as infrastructure during the earlier campaign. Its owner consequently occupied a different role from the operators using it. <sup><a href="#oilrig-source-2" aria-label="Source 2">[2]</a></sup></li>
+          </ul>
+        </section>
+      </div>
+      <section>
+        <h2>Campaign in focus · Outer Space and its successor · Israel, 2021–2022</h2>
+        <p>ESET reconstructed how a compromised human resources website supported Outer Space in 2021. In 2022 its researchers identified related activity, named Juicy Mix, with an updated backdoor and further Israeli targets. ESET published the comparison in September 2023 and refined the attribution in June 2025. Recording that update preserves both the original OilRig finding and the narrower group to which ESET now assigns the evidence. <sup><a href="#oilrig-source-2" aria-label="Source 2">[2]</a></sup></p>
+      </section>
+      <section class="source-notes">
+        <h2>Sources and evidence</h2>
+        <ol>
+        <li id="oilrig-source-1">MITRE ATT&amp;CK, 31 July 2026; group overview, associated names and techniques. <a href="https://attack.mitre.org/groups/G0049/">OilRig (APT34) · G0049</a></li>
+        <li id="oilrig-source-2">ESET, 21 September 2023, updated 5 June 2025; tracking update and campaign overviews. <a href="https://www.welivesecurity.com/en/eset-research/oilrigs-outer-space-juicy-mix-same-ol-rig-new-drill-pipes/">OilRig’s Outer Space and Juicy Mix</a></li>
+        </ol>
+      </section>
+      <a href="index.html">Back to index</a>
+    </article>
+  </main>
+</body>
+</html>

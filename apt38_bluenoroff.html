@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APT38 | Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <p class="site-title">Analyst Notebook</p>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <nav aria-label="Profile navigation"><a href="index.html">Back to index</a></nav>
+    <article class="profile" id="apt38" data-name="APT38" data-country="North Korea" data-aliases="Bluenoroff, BeagleBoyz" data-topics="banking financial theft Bangladesh SWIFT">
+      <h1>APT38</h1>
+      <p class="intro">APT38 is the North Korean financial operations cluster associated with the theft of 81 million US dollars from Bangladesh Bank. <sup><a href="#apt38-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt38-source-2" aria-label="Source 2">[2]</a></sup><sup><a href="#apt38-source-3" aria-label="Source 3">[3]</a></sup></p>
+      <div class="grid">
+        <section>
+          <h2>At a glance</h2>
+          <dl>
+            <dt>Names in reporting</dt><dd>MITRE associates Bluenoroff and BeagleBoyz with this group. Mandiant introduced APT38 to distinguish operations against financial institutions within a wider body of research often described as Lazarus. Sharing a developer or software component is insufficient to make the two labels interchangeable. <sup><a href="#apt38-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt38-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Associated country</dt><dd>North Korea <sup><a href="#apt38-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Attribution</dt><dd>MITRE records attribution to the Reconnaissance General Bureau. Mandiant assesses that these operations sought revenue for the North Korean regime. The financial objective is an important part of the group definition. <sup><a href="#apt38-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt38-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Objectives and targets</dt><dd>Reported victims include banks and other financial institutions in several regions. The assets of interest include payment instructions and systems used by staff to manage interbank transfers. <sup><a href="#apt38-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt38-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Sources reviewed</dt><dd><time datetime="2026-12-11">11 December 2026</time></dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Modus operandi</h2>
+          <p>Mandiant describes lengthy investigations of the victim environment before attempted theft. Understanding how a bank handled a transaction mattered to the operation. In some cases, destructive activity followed theft, leaving the victim to investigate the missing funds while restoring normal business. <sup><a href="#apt38-source-2" aria-label="Source 2">[2]</a></sup></p>
+          <h2>Reported techniques</h2>
+          <ul>
+            <li>Researchers documented manipulation of payment instructions at financial institutions. The actor’s access to a bank’s systems must be distinguished from a compromise of the international payment network itself. <sup><a href="#apt38-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt38-source-2" aria-label="Source 2">[2]</a></sup></li>
+            <li>Destruction of systems after a transfer is a recurring feature of some APT38 cases. Its inclusion in the actor profile does not establish that it happened at every bank. <sup><a href="#apt38-source-2" aria-label="Source 2">[2]</a></sup></li>
+          </ul>
+        </section>
+      </div>
+      <section>
+        <h2>Campaign in focus · Bangladesh Bank · February 2016</h2>
+        <p>Fraudulent payment instructions resulted in the theft of 81 million US dollars. Mandiant investigated the incident and explicitly attributes the theft to APT38. The amount that left the bank is the appropriate figure for a briefing on realised losses. It answers a different question from the total value of instructions submitted or interrupted. This case also explains the practical value of maintaining a dedicated financial profile alongside the broader Lazarus record. <sup><a href="#apt38-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt38-source-2" aria-label="Source 2">[2]</a></sup><sup><a href="#apt38-source-3" aria-label="Source 3">[3]</a></sup></p>
+      </section>
+      <section class="source-notes">
+        <h2>Sources and evidence</h2>
+        <ol>
+        <li id="apt38-source-1">MITRE ATT&amp;CK, 09 October 2026; group overview, associated names and techniques. <a href="https://attack.mitre.org/groups/G0082/">APT38 · G0082</a></li>
+        <li id="apt38-source-2">Mandiant, 3 October 2018; group definition and financial targeting. <a href="https://cloud.google.com/blog/topics/threat-intelligence/apt38-details-on-new-north-korean-regime-backed-threat-group">APT38: Details on New North Korean Regime-Backed Threat Group</a></li>
+        <li id="apt38-source-3">Mandiant, 3 September 2024; opening retrospective. <a href="https://cloud.google.com/blog/topics/threat-intelligence/examining-web3-heists">DeFied Expectations: Examining Web3 Heists</a></li>
+        </ol>
+      </section>
+      <a href="index.html">Back to index</a>
+    </article>
+  </main>
+</body>
+</html>

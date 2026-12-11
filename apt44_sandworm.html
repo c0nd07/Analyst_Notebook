@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sandworm (APT44) | Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <p class="site-title">Analyst Notebook</p>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <nav aria-label="Profile navigation"><a href="index.html">Back to index</a></nav>
+<article class="profile" id="sandworm" data-name="Sandworm" data-aliases="APT44, APT 44, Voodoo Bear, Seashell Blizzard, ELECTRUM, Sandworm Team" data-country="Russia" data-topics="energy Ukraine electricity grid grey zone sabotage G0034">
+<div class="hero"><h1>Sandworm <small>APT44</small></h1>
+<p class="intro">Sandworm’s espionage and sabotage against Ukraine’s electricity sector show how a cyber operation can threaten the delivery of an essential service. <sup><a href="#sandworm-source-1">1</a>, <a href="#sandworm-source-3">3</a></sup></p></div>
+<div class="grid">
+<section><h2>At a glance</h2>
+<dl><dt>Names in reporting</dt><dd>Mandiant uses APT44. MITRE tracks Sandworm Team as G0034 and lists Seashell Blizzard and ELECTRUM among the associated names. <sup><a href="#sandworm-source-1">1</a>, <a href="#sandworm-source-2">2</a></sup></dd>
+<dt>Other reporting</dt><dd>CrowdStrike uses Voodoo Bear. <sup><a href="#sandworm-source-5">5</a></sup></dd>
+<dt>Associated country</dt><dd>Russia. <sup><a href="#sandworm-source-1">1</a></sup></dd>
+<dt>Sources reviewed</dt><dd><time datetime="2026-12-11">11 December 2026</time></dd>
+<dt>Attribution</dt><dd>In 2020, US prosecutors charged six officers of Russia’s GRU Unit 74455 in connection with operations attributed to Sandworm. The indictment sets out the allegations. <sup><a href="#sandworm-source-4">4</a></sup></dd>
+<dt>Reported activity</dt><dd>Active since at least 2009. Documented targets include Ukrainian power companies and government bodies, as well as organisations elsewhere in Europe. <sup><a href="#sandworm-source-2">2</a></sup></dd></dl></section>
+<section><h2>Modus operandi</h2>
+<p>Mandiant describes a group whose objectives vary with Russia’s military and political priorities. Across separate campaigns, investigators have documented intelligence collection, destruction of data and efforts to influence how the public interprets an incident. <sup><a href="#sandworm-source-1">1</a>, <a href="#sandworm-source-2">2</a></sup></p>
+<h2>Reported techniques</h2>
+<ul><li><b>Collection of local data · T1005.</b> MITRE records the theft of internal documents from compromised computers. <sup><a href="#sandworm-source-2">2</a></sup></li>
+<li><b>External defacement · T1491.002.</b> In Georgia in 2019, attackers altered the content displayed on public websites belonging to government, civil society and private organisations. <sup><a href="#sandworm-source-2">2</a></sup></li></ul></section></div>
+<section><h2>Campaign in focus · Ukraine’s electricity grid</h2>
+<figure><svg viewBox="0 0 600 104" role="img" aria-labelledby="timeline-title"><title id="timeline-title">Two separate incidents: a power cut in 2016 and an attempted disruption in April 2022.</title>
+<path d="M38 45 H550" stroke="#8ea8a4" stroke-width="2"/><g fill="#ffbe85"><circle cx="38" cy="45" r="6"/><circle cx="325" cy="45" r="6"/></g>
+<g fill="white" font-family="monospace" font-size="16"><text x="28" y="30">2016</text><text x="315" y="30">APRIL 2022</text><text x="28" y="78">Power cut</text><text x="315" y="78">Attempted disruption</text></g></svg>
+<figcaption>Two generations of Industroyer, with different reported outcomes. <sup><a href="#sandworm-source-3">3</a></sup></figcaption></figure>
+<p>In April 2022, ESET and Ukraine’s computer emergency response team investigated an attack against a Ukrainian energy provider. They identified Industroyer2, malware designed to interact with industrial control equipment, alongside software designed to wipe computers. Destructive activity was scheduled for 8 April. ESET assessed with <strong>high confidence</strong> that Sandworm was responsible. Its report describes an attempted disruption in 2022 and identifies the earlier Industroyer malware as having caused a power cut in 2016. <sup><a href="#sandworm-source-3">3</a></sup></p></section>
+<section id="sources" class="source-notes"><h2>Sources and evidence</h2>
+<div class="controls" id="controls" hidden><label for="kind">Filter sources </label><select id="kind"><option value="all">All evidence</option><option value="profile">Actor profiles</option><option value="incident">Incident investigation</option><option value="legal">Legal attribution</option></select> <span role="status" id="count"></span></div>
+<ol><li id="sandworm-source-1" value="1" data-kind="profile">Mandiant · 17 April 2024 · <a href="https://cloud.google.com/blog/topics/threat-intelligence/apt44-unearthing-sandworm">Unearthing APT44</a></li>
+<li id="sandworm-source-2" value="2" data-kind="profile">MITRE ATT&amp;CK · G0034, group description and techniques, reviewed 11 December 2026 · <a href="https://attack.mitre.org/groups/G0034/">Sandworm Team, group profile and techniques</a></li>
+<li id="sandworm-source-3" value="3" data-kind="incident">ESET Research · 12 April 2022 · <a href="https://www.eset.com/blog/en/business-topics/threat-landscape/industroyer2-industroyer-reloaded/">Industroyer2: Industroyer reloaded</a>, executive summary.</li>
+<li id="sandworm-source-4" value="4" data-kind="legal">US Department of Justice · October 2020 · <a href="https://www.justice.gov/d9/press-releases/attachments/2020/10/19/2020_10_19_unsealed_indictment_0.pdf">Unsealed GRU indictment</a>, opening paragraphs (PDF).</li><li id="sandworm-source-5" value="5" data-kind="profile">US HHS · 19 May 2022 · Sandworm alias table. <a href="https://www.hhs.gov/sites/default/files/major-cyber-orgs-of-russian-intelligence-services.pdf">Major Cyber Orgs of Russian Intelligence Services (PDF)</a></li></ol></section>
+<a href="index.html">Return to profile index</a>
+</article>
+  </main>
+<script>
+function initialiseSourceFilter() {
+  const selector = document.querySelector('#kind');
+  const sources = [...document.querySelectorAll('[data-kind]')];
+  function filterSources() {
+    let visible = 0;
+    for (const source of sources) {
+      source.hidden = selector.value !== 'all' && source.dataset.kind !== selector.value;
+      if (!source.hidden) visible++;
+    }
+    document.querySelector('#count').textContent = visible + ' of ' + sources.length;
+  }
+  function revealCitation(hash) {
+    const source = document.getElementById(hash.slice(1));
+    if (source && source.hidden) {
+      selector.value = 'all';
+      filterSources();
+      source.scrollIntoView();
+    }
+  }
+  document.querySelectorAll('#sandworm sup a').forEach(link => {
+    link.addEventListener('click', () => revealCitation(link.hash));
+  });
+  window.addEventListener('hashchange', () => revealCitation(location.hash));
+  selector.addEventListener('change', filterSources);
+  document.querySelector('#controls').hidden = false;
+  filterSources();
+}
+initialiseSourceFilter();
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APT41 | Analyst Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
+      <div>
+      <p class="site-title">Analyst Notebook</p>
+      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      </div>
+      <figure class="masthead-art"><img class="masthead-image"
+         src="assets/images/gm_signal_header.jpg"
+         alt="Abstract signal illustration"></figure>
+    </a>
+  </header>
+  <main>
+    <nav aria-label="Profile navigation"><a href="index.html">Back to index</a></nav>
+    <article class="profile" id="apt41" data-name="APT41" data-country="China" data-aliases="Wicked Panda, Brass Typhoon" data-topics="espionage finance shipping logistics technology databases">
+      <h1>APT41</h1>
+      <p class="intro">APT41 has conducted prolonged espionage against commercial networks, alongside separately reported activity undertaken for financial gain. <sup><a href="#apt41-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt41-source-2" aria-label="Source 2">[2]</a></sup></p>
+      <div class="grid">
+        <section>
+          <h2>At a glance</h2>
+          <dl>
+            <dt>Names in reporting</dt><dd>MITRE lists Wicked Panda and Brass Typhoon. Reporting on BARIUM and Winnti overlaps only in part with APT41, so either label requires a check against the particular incident being briefed. <sup><a href="#apt41-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Associated country</dt><dd>China <sup><a href="#apt41-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Attribution</dt><dd>Researchers assess that APT41 conducts Chinese state-sponsored espionage. Its history of financially motivated operations makes the identity of the operator an insufficient basis for deciding the purpose of an individual intrusion. <sup><a href="#apt41-source-1" aria-label="Source 1">[1]</a></sup></dd>
+            <dt>Objectives and targets</dt><dd>Targets have included technology, finance and the video game industry. A more recent investigation covered shipping and logistics, media, automotive and technology companies across Europe and Asia. <sup><a href="#apt41-source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#apt41-source-2" aria-label="Source 2">[2]</a></sup></dd>
+            <dt>Sources reviewed</dt><dd><time datetime="2026-12-11">11 December 2026</time></dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Modus operandi</h2>
+          <p>Mandiant and Google’s Threat Analysis Group observed continued access across several companies. The investigators followed activity beyond the first affected computer and identified collection from business databases. That distinction matters when a briefing needs to explain which records an intruder could actually read. <sup><a href="#apt41-source-2" aria-label="Source 2">[2]</a></sup></p>
+          <h2>Reported techniques</h2>
+          <ul>
+            <li>Investigators documented the export of database contents. This offers more specific evidence of collection than a report that an affected organisation merely owned a database. <sup><a href="#apt41-source-2" aria-label="Source 2">[2]</a></sup></li>
+            <li>The group maintained access over an extended period and transferred sensitive information outside victim environments. The investigation also led to remediation of affected cloud accounts. <sup><a href="#apt41-source-2" aria-label="Source 2">[2]</a></sup></li>
+          </ul>
+        </section>
+      </div>
+      <section>
+        <h2>Campaign in focus · Commercial espionage · 2023–2024</h2>
+        <p>On 18 July 2024 Mandiant reported a campaign it had traced back to 2023. Most of the organisations identified operated in Italy, Spain, Taiwan, Thailand, Turkey or the UK. The investigators attributed the compromises to APT41 and reported prolonged data extraction. Their account supports a conclusion about loss of confidentiality across several businesses. It leaves the precise commercial or intelligence value of each victim’s records open. <sup><a href="#apt41-source-2" aria-label="Source 2">[2]</a></sup></p>
+      </section>
+      <section class="source-notes">
+        <h2>Sources and evidence</h2>
+        <ol>
+        <li id="apt41-source-1">MITRE ATT&amp;CK, 31 July 2026; group overview, associated names and techniques. <a href="https://attack.mitre.org/groups/G0096/">APT41 · G0096</a></li>
+        <li id="apt41-source-2">Mandiant, 18 July 2024; executive summary. <a href="https://cloud.google.com/blog/topics/threat-intelligence/apt41-arisen-from-dust">APT41 Has Arisen From the DUST</a></li>
+        </ol>
+      </section>
+      <a href="index.html">Back to index</a>
+    </article>
+  </main>
+</body>
+</html>
