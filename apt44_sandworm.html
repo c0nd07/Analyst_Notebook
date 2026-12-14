@@ -1,4 +1,9 @@
 <!doctype html>
+<!--
+  Sandworm (APT44) fact sheet covering attribution, reported activity and sources.
+  Author: Eoin Murphy
+  Date: 10/12/26
+-->
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
@@ -11,7 +16,7 @@
     <a class="masthead" href="index.html" aria-label="Analyst Notebook home">
       <div>
       <p class="site-title">Analyst Notebook</p>
-      <p>Security Analyst Files on advanced persistent threat groups.</p>
+      <p>Analyst files on advanced persistent threat groups.</p>
       </div>
       <figure class="masthead-art"><img class="masthead-image"
          src="assets/images/gm_signal_header.jpg"
@@ -42,6 +47,7 @@
 <g fill="white" font-family="monospace" font-size="16"><text x="28" y="30">2016</text><text x="315" y="30">APRIL 2022</text><text x="28" y="78">Power cut</text><text x="315" y="78">Attempted disruption</text></g></svg>
 <figcaption>Two generations of Industroyer, with different reported outcomes. <sup><a href="#sandworm-source-3">3</a></sup></figcaption></figure>
 <p>In April 2022, ESET and Ukraine’s computer emergency response team investigated an attack against a Ukrainian energy provider. They identified Industroyer2, malware designed to interact with industrial control equipment, alongside software designed to wipe computers. Destructive activity was scheduled for 8 April. ESET assessed with <strong>high confidence</strong> that Sandworm was responsible. Its report describes an attempted disruption in 2022 and identifies the earlier Industroyer malware as having caused a power cut in 2016. <sup><a href="#sandworm-source-3">3</a></sup></p></section>
+<!-- The numbered citations in the profile link to the IDs in this source list. -->
 <section id="sources" class="source-notes"><h2>Sources and evidence</h2>
 <div class="controls" id="controls" hidden><label for="kind">Filter sources </label><select id="kind"><option value="all">All evidence</option><option value="profile">Actor profiles</option><option value="incident">Incident investigation</option><option value="legal">Legal attribution</option></select> <span role="status" id="count"></span></div>
 <ol><li id="sandworm-source-1" value="1" data-kind="profile">Mandiant · 17 April 2024 · <a href="https://cloud.google.com/blog/topics/threat-intelligence/apt44-unearthing-sandworm">Unearthing APT44</a></li>
@@ -63,6 +69,7 @@ function initialiseSourceFilter() {
     }
     document.querySelector('#count').textContent = visible + ' of ' + sources.length;
   }
+  // Restore the full list when a citation points to a source hidden by the filter.
   function revealCitation(hash) {
     const source = document.getElementById(hash.slice(1));
     if (source && source.hidden) {

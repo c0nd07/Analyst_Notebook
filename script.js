@@ -1,4 +1,11 @@
-function normalise(value) {
+/**
+ * @file Search, country filtering and card navigation for the profile directory.
+ * Author: Eoin Murphy
+ * Date: 10/12/26
+ */
+
+/** Treat spaced APT designations such as “APT 44” as a single search term. */
+function normalise(value = "") {
   return value.toLowerCase().replace(/\bapt\s+(?=\d)/g, 'apt');
 }
 
@@ -67,6 +74,7 @@ function initialiseDirectory() {
   row.addEventListener('scroll', updateButtons);
   window.addEventListener('resize', updateButtons);
 
+  // Build the searchable text once so typing only needs to filter the cards.
   const profiles = Array.from(document.querySelectorAll('#articles li'), preview => {
     const { name, aliases, country, topics } = preview.dataset;
     const text = [name, aliases, country, topics, preview.textContent].map(normalise).join(' ');
@@ -78,6 +86,7 @@ function initialiseDirectory() {
     country.add(new Option(name, name));
   }
 
+  /** Show cards that match the selected country and every search term. */
   function filterProfiles() {
     const terms = normalise(search.value).trim().split(/\s+/).filter(Boolean);
     let count = 0;

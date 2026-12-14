@@ -1,4 +1,13 @@
-* { box-sizing: border-box; }
+/**
+ * Shared layout and typography for the directory and actor fact sheets.
+ * Author: Eoin Murphy
+ * Date: 10/12/26
+ */
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   max-width: 68rem;
   margin: auto;
@@ -7,11 +16,34 @@ body {
   color: #ffffff;
   font: 1rem/1.6 "Courier New", Courier, monospace;
 }
-h1, h2, h3 { font-weight: 400; line-height: 1.2; }
-h1 { font-size: clamp(2rem, 6vw, 4rem); }
-label { display: block; }
-input, button { max-width: 100%; padding: .5rem; font: inherit; }
-:focus-visible { outline: 3px solid #226c83; outline-offset: 2px; }
+
+h1,
+h2,
+h3 {
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+}
+
+label {
+  display: block;
+}
+
+input,
+button {
+  max-width: 100%;
+  padding: .5rem;
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #226c83;
+  outline-offset: 2px;
+}
+
 #articles {
   display: grid;
   grid-auto-flow: column;
@@ -26,13 +58,41 @@ input, button { max-width: 100%; padding: .5rem; font: inherit; }
   overflow-x: auto;
   scroll-snap-type: x mandatory;
 }
-#articles::-webkit-scrollbar { display: none; }
-.carousel { display: flex; align-items: center; gap: .375rem; margin: 1rem 0; }
-.carousel.drag-enabled #articles, .carousel.drag-enabled .profile-card { cursor: grab; }
-.carousel.drag-enabled #articles { user-select: none; }
-.carousel #articles.dragging, .carousel #articles.dragging .profile-card { cursor: grabbing; }
-#articles.dragging { scroll-snap-type: none; scroll-behavior: auto; }
-#articles > li { scroll-snap-align: start; }
+
+#articles::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  gap: .375rem;
+  margin: 1rem 0;
+}
+
+.carousel.drag-enabled #articles,
+.carousel.drag-enabled .profile-card {
+  cursor: grab;
+}
+
+.carousel.drag-enabled #articles {
+  user-select: none;
+}
+
+.carousel #articles.dragging,
+.carousel #articles.dragging .profile-card {
+  cursor: grabbing;
+}
+
+#articles.dragging {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+#articles>li {
+  scroll-snap-align: start;
+}
+
 .profile-card {
   display: block;
   height: 100%;
@@ -45,12 +105,36 @@ input, button { max-width: 100%; padding: .5rem; font: inherit; }
   overflow: hidden;
   overflow-wrap: anywhere;
 }
-.profile-card h3 { margin: 0; font-size: 1.5rem; color: #b0ebe3; }
-.profile-card:hover h3, .profile-card:focus-visible h3 { text-decoration: underline; }
-.profile-card:focus-visible { outline: 3px solid white; outline-offset: -4px; }
-.profile-card p { margin: .75rem 0 0; }
-.profile-card .nation { margin-top: .25rem; }
-.profile-card .aliases { font-size: .9rem; color: #d5e6e4; }
+
+.profile-card h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #b0ebe3;
+}
+
+.profile-card:hover h3,
+.profile-card:focus-visible h3 {
+  text-decoration: underline;
+}
+
+.profile-card:focus-visible {
+  outline: 3px solid white;
+  outline-offset: -4px;
+}
+
+.profile-card p {
+  margin: .75rem 0 0;
+}
+
+.profile-card .nation {
+  margin-top: .25rem;
+}
+
+.profile-card .aliases {
+  font-size: .9rem;
+  color: #d5e6e4;
+}
+
 .strip-arrow {
   flex: 0 0 44px;
   width: 44px;
@@ -61,6 +145,7 @@ input, button { max-width: 100%; padding: .5rem; font: inherit; }
   color: white;
   cursor: pointer;
 }
+
 .strip-arrow::before {
   content: "";
   display: inline-block;
@@ -70,11 +155,24 @@ input, button { max-width: 100%; padding: .5rem; font: inherit; }
   border-right: 4px solid;
   transform: translateX(-2px) rotate(45deg);
 }
-#previous::before { transform: translateX(2px) rotate(-135deg); }
-.strip-arrow:disabled { opacity: .5; cursor: default; }
-.strip-arrow:focus-visible { outline: 3px solid white; }
+
+#previous::before {
+  transform: translateX(2px) rotate(-135deg);
+}
+
+.strip-arrow:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.strip-arrow:focus-visible {
+  outline: 3px solid white;
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  #articles { scroll-behavior: smooth; }
+  #articles {
+    scroll-behavior: smooth;
+  }
 }
 
 .search-field {
@@ -121,7 +219,10 @@ input, button { max-width: 100%; padding: .5rem; font: inherit; }
   padding-bottom: 1rem;
 }
 
-.masthead:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+.masthead:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
 
 .masthead h1 {
   margin-top: 0;
@@ -132,7 +233,10 @@ input, button { max-width: 100%; padding: .5rem; font: inherit; }
   height: auto;
 }
 
-a { color: #b0ebe3; text-underline-offset: .18em; }
+a {
+  color: #b0ebe3;
+  text-underline-offset: .18em;
+}
 
 .site-title {
   margin: 0;
@@ -140,39 +244,132 @@ a { color: #b0ebe3; text-underline-offset: .18em; }
   line-height: 1.2;
 }
 
-.profile { padding-block: 1.5rem; }
-.profile p, .profile dd { max-width: 68ch; }
-.profile section, .profile footer {
+.profile {
+  padding-block: 1.5rem;
+}
+
+.profile p,
+.profile dd {
+  max-width: 68ch;
+}
+
+.profile section,
+.profile footer {
   border-top: 1px solid #28635c;
   padding-block: 1rem;
 }
-.profile dl { padding: 1rem; background: #245052; }
-.profile dt { font-weight: bold; }
-.profile dd { margin: .25rem 0 1rem; }
-.profile figure { margin-inline: 0; max-width: 42rem; }
-.profile figure svg { display: block; width: 100%; background: #245052; }
-.profile figcaption, .profile footer { color: #c6d8d8; }
-.profile select { max-width: 100%; padding: .35rem; font: inherit; }
-.profile li { margin-bottom: .65rem; }
-.profile footer { display: flex; flex-wrap: wrap; gap: .5rem 2rem; }
 
+.profile dl {
+  padding: 1rem;
+  background: #245052;
+}
+
+.profile dt {
+  font-weight: bold;
+}
+
+.profile dd {
+  margin: .25rem 0 1rem;
+}
+
+.profile figure {
+  margin-inline: 0;
+  max-width: 42rem;
+}
+
+.profile figure svg {
+  display: block;
+  width: 100%;
+  background: #245052;
+}
+
+.profile figcaption,
+.profile footer {
+  color: #c6d8d8;
+}
+
+.profile select {
+  max-width: 100%;
+  padding: .35rem;
+  font: inherit;
+}
+
+.profile li {
+  margin-bottom: .65rem;
+}
+
+.profile footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 2rem;
+}
+
+/* Keep profile sections stacked until there is room for two columns. */
 @media (min-width: 48rem) {
-  .profile .grid { display: grid; grid-template-columns: 2fr 3fr; gap: 2rem; }
+  .profile .grid {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 2rem;
+  }
 }
 
+/* Include every Sandworm reference in print, even when a source filter is active. */
 @media print {
-  .profile nav, .profile .controls { display: none; }
-  #sources li[hidden] { display: list-item; }
+
+  .profile nav,
+  .profile .controls {
+    display: none;
+  }
+
+  #sources li[hidden] {
+    display: list-item;
+  }
 }
 
-.masthead-art { margin: 0; max-width: 34%; }
-.masthead-image { max-width: 100%; }
-.masthead-art figcaption { font-size: .75rem; color: #c6d8d8; }
-.filter-row { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; }
-#country { padding: .5rem; font: inherit; }
-article.profile { border-top: 2px solid #28635c; }
-.profile > h2, .profile .hero h2 { font-size: clamp(2rem, 5vw, 3rem); }
-.source-notes { color: #d5e6e4; font-size: .94rem; }
+.masthead-art {
+  margin: 0;
+  max-width: 34%;
+}
 
-.profile { overflow-wrap: anywhere; }
-.profile :target { scroll-margin-top: 1rem; }
+.masthead-image {
+  max-width: 100%;
+}
+
+.masthead-art figcaption {
+  font-size: .75rem;
+  color: #c6d8d8;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1rem;
+}
+
+#country {
+  padding: .5rem;
+  font: inherit;
+}
+
+article.profile {
+  border-top: 2px solid #28635c;
+}
+
+.profile>h2,
+.profile .hero h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.source-notes {
+  color: #d5e6e4;
+  font-size: .94rem;
+}
+
+.profile {
+  overflow-wrap: anywhere;
+}
+
+.profile :target {
+  scroll-margin-top: 1rem;
+}
